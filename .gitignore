@@ -1,0 +1,31 @@
+# ---------- 敏感信息（绝对不要上传） ----------
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+credentials
+
+# ---------- 系统/临时文件 ----------
+Thumbs.db
+Desktop.ini
+*.tmp
+*.log
+.DS_Store
+
+# ---------- 编辑器/IDE ----------
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ---------- 编译产物/依赖 ----------
+node_modules/
+dist/
+build/
+target/
+*.class
+*.pyc
+__pycache__/
